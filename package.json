@@ -1,0 +1,10 @@
+{
+  "name": "ca-driving-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Unofficial California DMV-style practice exam based on the 2025 handbook",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    >
+    <title>California Class C Practice Exam</title>
+    <meta
+      name="description"
+      content="Unofficial California DMV-style practice tests based on the 2025 California Driver's Handbook."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero__topline">
+          <span class="hero__badge">California Class C Practice Exam</span>
+          <span class="hero__meta">Handbook-based simulator</span>
+        </div>
+
+        <div class="hero__content">
+          <div>
+            <p class="hero__eyebrow">Study mode, not DMV mode</p>
+            <h1 class="hero__title">A realistic California driver test simulator that keeps the questions you miss.</h1>
+            <p class="hero__lede">
+              Built from the 2025 California Driver's Handbook and tuned to feel close to the real knowledge exam without presenting itself as an official DMV product.
+            </p>
+          </div>
+
+          <div class="hero__summary glass-card">
+            <p class="hero__summary-label">Designed for</p>
+            <ul class="hero__list">
+              <li>Full mixed practice exams</li>
+              <li>Renewal-style shorter drills</li>
+              <li>Missed-question-only review sets</li>
+              <li>Saved progress on this device</li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <main id="app" class="app-shell" aria-live="polite"></main>
+
+      <footer class="site-footer">
+        <p>
+          Unofficial study tool. Source material: <strong>California Driver's Handbook</strong> (California DMV, 2025, CC BY-NC 4.0).
+        </p>
+      </footer>
+    </div>
+
+    <noscript>
+      <div class="noscript">
+        JavaScript is required to run the exam simulator.
+      </div>
+    </noscript>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
