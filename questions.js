@@ -2586,5 +2586,1925 @@ export const QUESTION_BANK = [
     explanation:
       "The handbook says the window on the driver side must open for the drive test.",
     citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q173",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "What minimum tire tread depth is required for the vehicle used on a California drive test?",
+    choices: [
+      "At least 1/32-inch of uniform tread depth.",
+      "At least 1/16-inch of tread depth.",
+      "Any tread depth is acceptable if the tire is inflated."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says the test vehicle's tires must have at least 1/32-inch of uniform tread depth.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q174",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "What is a bike route?",
+    choices: [
+      "A route marked with bike-route signs and shared-roadway markings on streets shared with vehicle traffic.",
+      "A lane reserved only for bicycles and separated by barriers.",
+      "Any street where drivers must travel below 15 mph."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a bike route uses bike-route signs and shared-roadway markings to designate a preferred route for bicyclists on streets shared with vehicle traffic.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q175",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "What is a bicycle boulevard?",
+    choices: [
+      "A street that prioritizes bicycle travel while still being shared with vehicle traffic.",
+      "A freeway shoulder reserved for bicycles.",
+      "A painted bike lane next to a curb."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook describes a bicycle boulevard as a street that prioritizes bicycle travel on streets shared with vehicle traffic.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q176",
+    section: "Section 5: An Introduction to Driving",
+    category: "safeDriving",
+    prompt: "Which of the following can be a symptom of carbon monoxide poisoning from vehicle exhaust?",
+    choices: [
+      "Yawning or dizziness.",
+      "Improved night vision.",
+      "A sudden increase in alertness."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook lists symptoms of carbon monoxide poisoning that include tiredness, yawning, dizziness, nausea, headache, and ringing in the ears.",
+    citation: "California Driver's Handbook (2025), Section 5: An Introduction to Driving"
+  },
+  {
+    id: "q177",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "When renewing a California driver's license, what is the handbook's eLearning option?",
+    choices: [
+      "A no-fail, self-paced interactive course with quizzes after each module.",
+      "A live video call with a DMV examiner.",
+      "A paper booklet you mail back to DMV."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook describes eLearning as a no-fail, self-paced interactive course with quizzes after each module for eligible renewals.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q178",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "Why might a DMV examiner give you two or more instructions at one time during a drive test?",
+    choices: [
+      "To see whether you can understand and properly follow both directions.",
+      "To let you choose whichever direction sounds easier.",
+      "To make sure you memorize the route in advance."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says the examiner may give two or more instructions at once to determine whether you can understand and follow both correctly.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q179",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "Unless you are already licensed, who must come with you on the day of your behind-the-wheel test?",
+    choices: [
+      "Another California-licensed driver who is at least 18 years old, or 25 if you are a minor.",
+      "Any adult who has vehicle insurance.",
+      "A driving instructor employed by DMV."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook requires another California-licensed driver to accompany you unless you are already licensed. That driver must be at least 18, or 25 for minors.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q180",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "What can happen if the windshield of your drive test vehicle is cracked?",
+    choices: [
+      "Nothing, as long as the crack is on the passenger side.",
+      "The drive test may be postponed.",
+      "You may continue only if you sign a waiver."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says the windshield must provide a full, clear, unblocked view and notes that windshield cracks may postpone the test.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q181",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "How much clearance must there be between the bottom of the foot brake pedal and the floorboard when the pedal is depressed?",
+    choices: [
+      "At least one inch.",
+      "At least two inches.",
+      "No specific clearance is required."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says there must be at least one inch of clearance between the bottom of the brake pedal and the floorboard when the pedal is depressed.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q182",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "For the California drive test, how loud must the horn be?",
+    choices: [
+      "Loud enough to be heard from at least 200 feet away.",
+      "Loud enough to be heard from at least 50 feet away.",
+      "Any working horn is acceptable."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says the horn must be designed for the vehicle, in proper working condition, and loud enough to be heard from at least 200 feet away.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q183",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "Who is normally allowed to accompany you during the behind-the-wheel drive test?",
+    choices: [
+      "Only the examiner, with limited exceptions such as training, service animals, and certain law enforcement situations.",
+      "Any parent or guardian who stays silent during the test.",
+      "A translator seated in the back seat."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says only the examiner may accompany you during the drive test, except in limited situations such as training, service animals, and certain law enforcement cases.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q184",
+    section: "Section 1: The California Driver's License",
+    category: "testing",
+    prompt: "What does the handbook say about driver's licenses for undocumented residents in California?",
+    choices: [
+      "California offers driver's licenses for all residents regardless of immigration status.",
+      "Only residents with federal immigration documents may apply.",
+      "Undocumented residents may apply only for instruction permits, not licenses."
+    ],
+    answer: 0,
+    explanation:
+      "Section 1 says California offers driver's licenses for all residents regardless of immigration status.",
+    citation: "California Driver's Handbook (2025), Section 1: The California Driver's License"
+  },
+  {
+    id: "q185",
+    section: "Section 1: The California Driver's License",
+    category: "testing",
+    prompt: "For organ and tissue donor information, where does the handbook direct you?",
+    choices: [
+      "Donate Life California.",
+      "The California Highway Patrol.",
+      "The Secretary of State website."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook directs drivers to Donate Life California for organ and tissue donor information.",
+    citation: "California Driver's Handbook (2025), Section 1: The California Driver's License"
+  },
+  {
+    id: "q186",
+    section: "Section 1: The California Driver's License",
+    category: "testing",
+    prompt: "Where does the handbook direct drivers to learn about the requirements and benefits of a Veteran designation?",
+    choices: [
+      "The DMV veterans page.",
+      "The U.S. Department of Veterans Affairs hospital website.",
+      "The California courts website."
+    ],
+    answer: 0,
+    explanation:
+      "Section 1 tells drivers to visit the DMV veterans page to learn about the requirements and benefits of a Veteran designation.",
+    citation: "California Driver's Handbook (2025), Section 1: The California Driver's License"
+  },
+  {
+    id: "q187",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "If your parents or guardians share joint custody and you are under 18, who must sign your application?",
+    choices: [
+      "Both parents or guardians.",
+      "Either parent or guardian.",
+      "Only the parent listed as the primary custodial parent."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that if your parents or guardians share joint custody, both must sign the application.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q188",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "Besides approving the application, what must a parent or guardian do for an under-18 applicant?",
+    choices: [
+      "Accept financial responsibility.",
+      "Provide proof that they own the vehicle used for practice.",
+      "Agree to attend the minor's knowledge test."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a parent or guardian must sign to approve the application and accept financial responsibility for a driver under 18.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q189",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "What must a driver training instructor carry when giving instruction?",
+    choices: [
+      "An instructor's ID card.",
+      "A signed permission slip from DMV.",
+      "A notarized lesson plan."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says instructors must carry an instructor's ID card and that students should ask to see it.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q190",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "When must you provide a legal full name document with your application?",
+    choices: [
+      "When the name on your identity document and application do not match.",
+      "Only when applying for a REAL ID.",
+      "Only if you are under 18."
+    ],
+    answer: 0,
+    explanation:
+      "Section 2 says you must provide a legal full name document when the name on your identity document and application do not match.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q191",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "During the first 12 months of a provisional license, which of these is prohibited?",
+    choices: [
+      "Driving for pay or operating a vehicle that requires a commercial Class A, B, or C license.",
+      "Driving with a parent or guardian in the front seat.",
+      "Driving to school with a signed note."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says provisional drivers may not drive for pay or operate vehicles that require a commercial Class A, B, or C license.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q192",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "What does a flashing yellow traffic signal light mean?",
+    choices: [
+      "Stop, then proceed only if no vehicles are coming.",
+      "Proceed with caution if the way is clear.",
+      "You may drive through without slowing."
+    ],
+    answer: 1,
+    explanation:
+      "A flashing yellow light means proceed with caution if the roadway is clear.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q193",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "What does a flashing yellow arrow mean at an intersection?",
+    choices: [
+      "You may turn left after yielding to oncoming traffic, bicyclists, and pedestrians.",
+      "You have a protected left turn with no need to yield.",
+      "Left turns are prohibited until the signal changes."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a flashing yellow arrow allows a left turn after yielding to oncoming traffic, bicyclists, and pedestrians.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q194",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "With a solid green traffic signal, when should you stay out of the intersection?",
+    choices: [
+      "When you cannot get completely across before the light turns red.",
+      "Only when a police officer is present.",
+      "Only when the intersection has a marked crosswalk."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says not to enter an intersection on green unless you have enough space to get completely across without creating a danger.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q195",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "On a pedestrian signal, what do the countdown numbers mean?",
+    choices: [
+      "The number of lanes a pedestrian must cross.",
+      "The seconds left for crossing the street.",
+      "The number of pedestrians allowed in the crosswalk."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says the numbers on pedestrian signals count down the seconds left for crossing the street.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q196",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "At a diagonal crossing, when may pedestrians cross?",
+    choices: [
+      "Any time traffic is stopped in both directions.",
+      "Only when the WALK signal allows it.",
+      "Whenever the countdown timer shows more than five seconds."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says diagonal crossings may be used only when the WALK signal allows pedestrians to cross.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q197",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "If there are no pedestrian signals at an intersection, what should pedestrians and drivers obey?",
+    choices: [
+      "Only the crosswalk markings.",
+      "The vehicle traffic signals.",
+      "The speed limit signs."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says that when there are no pedestrian signals, people must obey the vehicle traffic signals.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q198",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "At night, red reflectors shining in your headlights usually mean:",
+    choices: [
+      "You are driving the wrong way.",
+      "A school zone is ahead.",
+      "A railroad crossing is nearby."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says if you are driving at night and the road reflectors shine red in your headlights, you are likely going the wrong way.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q199",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "Which statement about roundabouts is correct?",
+    choices: [
+      "Enter heading to the right, travel counterclockwise, and do not stop or pass inside the roundabout.",
+      "Enter to the left of the central island if your exit is on the left.",
+      "Stop in the roundabout if you miss your exit."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to enter a roundabout heading right, travel counterclockwise, and not stop or pass inside it.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q200",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "If you miss your exit in a roundabout, what should you do?",
+    choices: [
+      "Stop and back up carefully.",
+      "Continue around until you return to your exit.",
+      "Turn across the center island to correct your route."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says that if you miss your exit in a roundabout, continue around until you return to it.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q201",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "In a multilane roundabout, which lane should you usually choose to turn right?",
+    choices: [
+      "The right lane, and exit in the right lane.",
+      "Either lane, then merge to the right while exiting.",
+      "The left lane, then cut across to the right exit."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook's roundabout example says right turns should use the right lane and exit in the right lane.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q202",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "In a multilane roundabout, if you go straight through, what is the rule about your exit lane?",
+    choices: [
+      "You may exit from whichever lane looks shortest.",
+      "You should exit in the same lane you entered.",
+      "You must always move to the right lane before exiting."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says a driver going straight through a roundabout may choose either lane but should exit in the lane entered.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q203",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "What should you not do when you encounter a blind pedestrian using a white cane or guide dog?",
+    choices: [
+      "Honk your horn at the person.",
+      "Stop before the crosswalk.",
+      "Use extra caution when turning or backing up."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook specifically says not to honk your horn at a blind person.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q204",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "When a blind pedestrian pulls in their cane and steps away from the intersection, this usually means:",
+    choices: [
+      "You should back up immediately.",
+      "You may go.",
+      "The person is asking you to honk."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says this gesture usually means you may go.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q205",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "Why should you be especially careful around blind pedestrians when driving a hybrid or electric vehicle?",
+    choices: [
+      "Because these vehicles usually travel faster than other vehicles.",
+      "Because blind pedestrians often rely on vehicle sound to know one is nearby.",
+      "Because hybrids may not stop at marked crosswalks."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook notes that blind pedestrians rely on sound to know a vehicle is nearby, which is especially important with quieter hybrid or electric vehicles.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q206",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "On a steep, narrow mountain road where neither vehicle can pass, which driver should back up?",
+    choices: [
+      "The vehicle facing uphill.",
+      "The vehicle facing downhill.",
+      "Whichever vehicle is smaller."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says the downhill-facing vehicle should back up because the uphill-facing driver has the right-of-way.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q207",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "If you cannot see a truck's side mirrors, what does that usually mean?",
+    choices: [
+      "The truck driver cannot see you.",
+      "The truck is about to change lanes.",
+      "You are in a legal passing zone."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says if you cannot see a truck's side mirrors, the truck driver cannot see you.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q208",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "At 55 mph, about how far can a large vehicle take to stop?",
+    choices: [
+      "About 200 feet.",
+      "Up to 400 feet.",
+      "About the same distance as a passenger car, around 300 feet."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says the average passenger vehicle can stop within 300 feet at 55 mph, while a large vehicle can take up to 400 feet.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q209",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "Why might a large truck appear to swing one way before turning the other way?",
+    choices: [
+      "Because its rear wheels follow a shorter path and the driver may need to swing wide to complete the turn.",
+      "Because the truck driver is inviting you to pass on the inside.",
+      "Because trucks must always start left turns from the right shoulder."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook explains that large vehicles often swing wide because the rear wheels follow a shorter turning path than the front wheels.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q210",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "On a divided highway with four or more lanes going in one direction, where may large trucks often be driven?",
+    choices: [
+      "In the two lanes farthest to the right.",
+      "Only in the far-left lane.",
+      "In any lane except the right lane."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says large vehicles and trucks may be driven in the two lanes farthest to the right on divided highways with four or more lanes in one direction.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q211",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "What is the rule about driving through a safety zone for pedestrians waiting for buses or streetcars?",
+    choices: [
+      "You may drive through it if no pedestrians are present.",
+      "You may drive through it only at 10 mph or less.",
+      "Do not drive through a safety zone under any condition."
+    ],
+    answer: 2,
+    explanation:
+      "The handbook says not to drive through a safety zone under any condition.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q212",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "When may you pass a light rail vehicle or streetcar on the left side?",
+    choices: [
+      "Whenever it is stopped and traffic is light.",
+      "Only when the tracks are too close to the right side to pass there, you are on a one-way street, or an officer directs you.",
+      "Any time you are traveling at least 10 mph slower than the light rail vehicle."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook allows passing on the left only in limited situations: if the tracks are too close to the right side, on a one-way street, or when directed by a traffic officer.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q213",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "On public roads, light rail vehicles have:",
+    choices: [
+      "The same rights and responsibilities as other vehicles.",
+      "Priority over all vehicles at all times, even against traffic signals.",
+      "The right to use only bus lanes and no other roadway."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says light rail vehicles have the same rights and responsibilities as other vehicles on public roads.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q214",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "What should you never do when sharing the road with a light rail vehicle?",
+    choices: [
+      "Turn in front of an approaching light rail vehicle.",
+      "Check for a light rail vehicle before crossing tracks.",
+      "Maintain a safe distance from it."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook specifically says never to turn in front of an approaching light rail vehicle.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q215",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "How close may you legally follow a fire engine, ambulance, or other emergency vehicle using its siren or flashing lights?",
+    choices: [
+      "No closer than 300 feet.",
+      "No closer than 100 feet.",
+      "As close as needed if you stay in your lane."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says it is against the law to follow within 300 feet of an emergency vehicle when its siren or flashing lights are on.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q216",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "Why can you be arrested for driving to the scene of a fire, collision, or other disaster?",
+    choices: [
+      "Because you are getting in the way of emergency and rescue personnel.",
+      "Because California requires all drivers to stay at least 10 miles away.",
+      "Because only tow trucks may use those roads."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says you can be arrested because driving to the scene interferes with firefighters, ambulance crews, and other rescue personnel.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q217",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "What does an orange and red triangle on the back of a vehicle usually mean?",
+    choices: [
+      "It is a slow-moving vehicle that usually travels 25 mph or less.",
+      "It is carrying hazardous cargo and cannot exceed 35 mph.",
+      "It is a school vehicle making frequent stops."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says some slow-moving vehicles display an orange and red triangle and usually travel at 25 mph or less.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q218",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "What is true about neighborhood electric vehicles (NEVs) and low-speed vehicles (LSVs)?",
+    choices: [
+      "They can reach a maximum speed of 25 mph and are restricted from roads with speed limits over 35 mph.",
+      "They may travel up to 45 mph on any public road.",
+      "They may use only private roads and parking lots."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says NEVs and LSVs have a maximum speed of 25 mph and are restricted from roads with speed limits greater than 35 mph.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q219",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "What does California law say about scaring horses or livestock on the road?",
+    choices: [
+      "It is against the law to intentionally scare them.",
+      "It is legal if you stay under 15 mph.",
+      "It is allowed only when no rider is present."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says it is against the law to intentionally scare horses or livestock.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q220",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "If you see a sign with a picture of an animal, what should you do?",
+    choices: [
+      "Watch for animals, slow down or stop, and follow directions from the person in charge of them.",
+      "Speed up so you pass the area before animals move toward the road.",
+      "Honk so the animals move away from the road."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that near animals you should watch for them on or near the road, slow down or stop if needed, and follow directions from the person in charge.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q221",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "When may bicyclists legally ride on certain freeway sections?",
+    choices: [
+      "When there is no alternate route and bicycling is not forbidden by law.",
+      "Only on weekends and holidays.",
+      "Only when riding in a marked bike lane."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says bicyclists may legally ride on some freeway sections where there is no alternate route and bicycling is not forbidden by law.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q222",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "On a one-way street, where may a bicyclist choose to ride?",
+    choices: [
+      "Near the left curb or edge of the road.",
+      "Only in the exact center of the lane.",
+      "Only on the sidewalk."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says bicyclists may choose to ride near the left curb or edge of a one-way street.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q223",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "How may bicyclists use crosswalks?",
+    choices: [
+      "By stopping and crossing as pedestrians.",
+      "By riding through at full speed without stopping.",
+      "Crosswalks are never available to bicyclists."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says bicyclists may choose to use crosswalks by stopping and crossing as pedestrians.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q224",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "In general, bicyclists must ride:",
+    choices: [
+      "In the same direction as traffic.",
+      "Facing oncoming traffic for visibility.",
+      "Only on the shoulder."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says bicyclists must ride in the same direction as traffic.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q225",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "At night, how visible must a bicycle's front white lamp be?",
+    choices: [
+      "From 300 feet.",
+      "From 100 feet.",
+      "From 500 feet."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a bicycle's front lamp must emit a white light visible from 300 feet.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q226",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "At night, how visible must a bicycle's rear red reflector, solid red light, or flashing red light be?",
+    choices: [
+      "From 500 feet.",
+      "From 200 feet.",
+      "From 100 feet."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a bicycle must have a built-in rear red reflector, solid red light, or flashing red light visible from 500 feet.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q227",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "At night, how visible must a bicyclist's pedal, shoe, or ankle reflector be?",
+    choices: [
+      "From 200 feet.",
+      "From 50 feet.",
+      "From 500 feet."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a white or yellow reflector on each pedal, the bicyclist's shoes, or ankles must be visible from 200 feet.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q228",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "When may a bicyclist ride away from the right curb or edge of the road?",
+    choices: [
+      "When the lane is too narrow for a bicycle and a vehicle to safely travel side-by-side.",
+      "Only when a police officer waves them left.",
+      "Only at night."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says bicyclists may move away from the right edge when a lane is too narrow for safe side-by-side travel.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q229",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "If you cannot give a bicyclist at least three feet of space, what should you do?",
+    choices: [
+      "Do not pass until three feet of clearance can be given.",
+      "Pass slowly as long as you honk first.",
+      "Pass on the shoulder."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that if you cannot give at least three feet of space, you must not pass the bicyclist until you can.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q230",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "When may you merge toward the curb or into a bike lane?",
+    choices: [
+      "Only when it is safe.",
+      "Any time you are traveling under 25 mph.",
+      "Only after coming to a complete stop."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says drivers should merge toward the curb or into the bike lane only when it is safe.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q231",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "roadPosition",
+    prompt: "How soon before a turn may you enter a bike lane?",
+    choices: [
+      "No more than 200 feet before starting the turn.",
+      "At least 500 feet before the turn.",
+      "Only at the intersection itself."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says drivers should enter a bike lane no more than 200 feet before starting a turn.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q232",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "How high can fines for traffic violations in a work zone be?",
+    choices: [
+      "$1,000 or more.",
+      "No more than $250.",
+      "Exactly $500."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says fines for traffic violations in a work zone can be $1,000 or more.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q233",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "What penalty can someone face for assaulting a highway worker?",
+    choices: [
+      "A fine of up to $2,000 and imprisonment for up to one year.",
+      "Only a warning for a first offense.",
+      "Automatic license revocation for five years."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says anyone convicted of assaulting a highway worker faces fines of up to $2,000 and imprisonment for up to one year.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q234",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "What happens to fines in a Safety Enhanced-Double Fine Zone?",
+    choices: [
+      "They are doubled.",
+      "They are cut in half if traffic is light.",
+      "They apply only to commercial vehicles."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says fines are doubled in Safety Enhanced-Double Fine Zones.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q235",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "What is true about fines in highway construction or maintenance zones when workers are present?",
+    choices: [
+      "They are doubled.",
+      "They do not change.",
+      "They apply only if you exceed the speed limit by more than 15 mph."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says fines are also doubled in highway construction or maintenance zones when workers are present.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q236",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "What must a vehicle with a hazardous load placard do before crossing railroad tracks?",
+    choices: [
+      "Stop before crossing.",
+      "Slow to 10 mph but keep moving.",
+      "Use only the far-right lane."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says vehicles displaying hazardous load placards must stop before crossing railroad tracks.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q237",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "If you choose to drive slower than other traffic, where should you drive?",
+    choices: [
+      "In the right lane.",
+      "In whichever lane has the least traffic.",
+      "In the left lane so other drivers can see you more easily."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that if you choose to drive slower than other traffic, you should drive in the right lane.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q238",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "If you are towing a trailer and there are four or more lanes in your direction with no special markings, where may you drive?",
+    choices: [
+      "Only in the two lanes closest to the right edge of the road.",
+      "In any lane except the far-right lane.",
+      "Only in the far-left lane."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a driver towing a vehicle or trailer must use the far-right lane or a slower-vehicle lane, and if none is marked on a roadway with four or more lanes in one direction, may drive only in the two lanes closest to the right edge.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q239",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "If you fail to stop for a school bus with flashing red lights, what can happen?",
+    choices: [
+      "You may be fined up to $1,000 and your driving privilege could be suspended for one year.",
+      "You will receive only a parking citation.",
+      "Your insurance company may be notified, but DMV takes no action."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says failing to stop for a school bus with flashing red lights may result in a fine of up to $1,000 and a one-year suspension of driving privilege.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q240",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "What does the handbook say about smoking when a minor is in your vehicle?",
+    choices: [
+      "You must not smoke, and you can be fined.",
+      "It is allowed if the windows are open.",
+      "It is allowed if the minor is in the back seat."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says you must not smoke when a minor is in the vehicle and notes that you can be fined.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q241",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "Dumping or abandoning an animal on a highway is punishable by:",
+    choices: [
+      "A fine of up to $1,000, six months in jail, or both.",
+      "A civil warning only.",
+      "A mandatory one-year license suspension and no fine."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says dumping or abandoning animals on a highway can be punished by a fine of up to $1,000, six months in jail, or both.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q242",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "Which statement about carrying a load on a passenger vehicle is correct?",
+    choices: [
+      "Nothing may extend beyond the left fenders or more than six inches beyond the right fenders.",
+      "Any load is legal if it is tied down with rope.",
+      "Items may extend any distance on either side as long as they are visible."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says you must not carry anything on a passenger vehicle that extends beyond the left fenders or more than six inches beyond the right fenders.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q243",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "How must cargo extending more than four feet from the rear bumper be marked during the day?",
+    choices: [
+      "With a 12-inch red or fluorescent orange square flag.",
+      "With one white light.",
+      "With reflective tape only."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says cargo extending more than four feet from the rear bumper must display a 12-inch red or fluorescent orange square flag during the day.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q244",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "How must cargo extending more than four feet from the rear bumper be marked at night?",
+    choices: [
+      "With two red lights.",
+      "With a yellow flag only.",
+      "It does not need any marking at night."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that at night, cargo extending more than four feet from the rear bumper must be marked with two red lights.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q245",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "When may a person ride in the back of a pickup or other truck?",
+    choices: [
+      "Only if the vehicle has secure seats and seat belts.",
+      "Any time the truck is traveling below 25 mph.",
+      "Only when the weather is clear."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a person may not ride in the back of a pickup or other truck unless the vehicle has secure seats and seat belts.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q246",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "What is required when transporting an animal in the back of a pickup or other truck?",
+    choices: [
+      "The animal must be properly secured.",
+      "The animal only needs water and shade.",
+      "Nothing special is required if the trip is short."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says animals transported in the back of a pickup or other truck must be properly secured.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q247",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "A video monitor visible to the driver is allowed only when it shows:",
+    choices: [
+      "Vehicle information, navigation, a media player, or radio.",
+      "A movie or streaming video with subtitles.",
+      "Any live camera feed, even if unrelated to driving."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a visible video monitor is not allowed unless it displays vehicle information, a navigation system, media player, or radio.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q248",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "Where may an electronic toll payment device be affixed?",
+    choices: [
+      "In a 5-inch square located in the center uppermost portion of the windshield.",
+      "Anywhere on the driver's side of the windshield.",
+      "Only on the rear window."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says an electronic toll payment device may be placed in a 5-inch square in the center uppermost portion of the windshield.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q249",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "Why should you not interrupt a funeral procession?",
+    choices: [
+      "It has the right-of-way, its vehicles display windshield markers and headlights, and you can be ticketed for interfering.",
+      "Because funeral processions always travel above the speed limit.",
+      "Because only law enforcement may drive near them."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a funeral procession has the right-of-way, its vehicles are identified with windshield markers and headlights, and drivers can be ticketed for interrupting it.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q250",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "What is true about an illegible license plate?",
+    choices: [
+      "It is illegal to operate a vehicle with one.",
+      "It is legal if your registration is current.",
+      "It matters only during annual registration renewal."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says you must not operate a vehicle with an illegible license plate.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q251",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "rules",
+    prompt: "What does the handbook say about altering a license plate?",
+    choices: [
+      "You must not alter a license plate in any way.",
+      "It is allowed if the numbers remain readable.",
+      "It is allowed only for decorative frames."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says you must not alter a license plate in any way.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q252",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "Even if you have the right-of-way on a freeway, what should you do for vehicles entering it?",
+    choices: [
+      "Make space for them and be ready for rapid changes.",
+      "Maintain your lane and speed no matter what.",
+      "Stop at the end of the entrance ramp."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to make space for vehicles entering freeways, even if you have the right-of-way.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q253",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "What should you do at intersections even when cross traffic has a red light or stop sign?",
+    choices: [
+      "Look both ways.",
+      "Assume cross traffic will stop and keep your eyes ahead.",
+      "Use your horn before entering."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to look both ways, even at intersections where traffic has a red light or stop sign.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q254",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "When should you check traffic behind you?",
+    choices: [
+      "Only before backing up.",
+      "When reducing speed, pulling to or away from the curb, stopping to park, and in similar situations.",
+      "Only on freeways."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says to check traffic behind you often, including when reducing speed, turning into a side road, stopping to park, or pulling to and away from the curb.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q255",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "At night, if a vehicle with only one light is driving toward you, what could it be?",
+    choices: [
+      "Only a car with a burned-out headlight.",
+      "A bicyclist, a motorcyclist, or a vehicle with a missing headlight.",
+      "A railroad maintenance vehicle only."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says a single light coming toward you at night may be a bicyclist, motorcyclist, or a vehicle with a missing headlight.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q256",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "If your vehicle has rear-wheel ABS and starts to skid, what should you do?",
+    choices: [
+      "Ease up on the brake so the front wheels can roll again, then steer into the skid.",
+      "Press the brake pedal harder and do not steer.",
+      "Remove your foot from the brake entirely and turn away from the skid."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that with rear-wheel ABS, you should ease up on the brake pedal until the front wheels roll again, then stop braking and steer into the direction of the skid.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q257",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "If your brakes get wet, how can you dry them?",
+    choices: [
+      "By lightly pressing the accelerator and brake pedals at the same time until they dry.",
+      "By parking immediately and waiting one hour.",
+      "By sharply pumping the parking brake while moving."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says wet brakes can be dried by lightly pressing the accelerator and brake pedals at the same time until the brakes dry.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q258",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "On packed snow, how much should you reduce your speed?",
+    choices: [
+      "By about half.",
+      "By 5 mph only.",
+      "You do not need to reduce speed if you have all-season tires."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to reduce your speed by half on packed snow.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q259",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "On ice, what speed does the handbook recommend you reduce to?",
+    choices: [
+      "No more than 5 mph.",
+      "No more than 15 mph.",
+      "About half of the posted speed limit."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to reduce your speed to no more than 5 mph on ice.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q260",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "When driving in high winds, what should you not use?",
+    choices: [
+      "Cruise control.",
+      "Your side mirrors.",
+      "Your low-beam headlights."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says drivers in high winds should maintain maximum control and should not use cruise control.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q261",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "During a law enforcement traffic break, what should you do?",
+    choices: [
+      "Turn on your emergency flashers, slow to the officer's speed, and do not pass the patrol vehicle until the lights are off.",
+      "Speed up and clear the area before traffic fully stops.",
+      "Stop immediately in your lane and wait for instructions."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to turn on your flashers, slowly decrease to the officer's speed, keep a safe distance, and not drive past the patrol vehicle until the emergency lights are turned off.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q262",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "When is it legal to leave a child age six or younger unattended in a vehicle?",
+    choices: [
+      "Only if the child is supervised by a person who is at least 12 years old.",
+      "Any time the vehicle is parked in the shade.",
+      "Only for less than five minutes."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says it is illegal to leave a child six years old or younger unattended in a vehicle, unless that child is supervised by someone at least 12 years old.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q263",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "A child must ride in a rear-facing child passenger restraint system if the child is under 2 years old, under 40 pounds, and:",
+    choices: [
+      "Under 3 feet 4 inches tall.",
+      "Under 4 feet 9 inches tall.",
+      "Under 60 pounds."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says children under 2 years old, under 40 pounds, and under 3 feet 4 inches tall must be secured in a rear-facing child passenger restraint system.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q264",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "Where must children under 8 years old, or less than 4 feet 9 inches tall, usually ride?",
+    choices: [
+      "In a child passenger restraint system in a rear seat, unless a listed exception applies.",
+      "In the front passenger seat if the shoulder belt fits.",
+      "In any seat as long as an adult is next to them."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says children under 8 years old, or less than 4 feet 9 inches tall, must be secured in a child passenger restraint system in a rear seat unless a specific exception applies.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q265",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "When may a child use a properly secured safety belt instead of a child restraint system?",
+    choices: [
+      "When the child is 8 years old or older, or at least 4 feet 9 inches tall.",
+      "When the child is 6 years old or older.",
+      "Only when riding in the back seat of a pickup."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says children who are 8 years old or older, or at least 4 feet 9 inches tall, may use a properly secured safety belt that meets federal standards.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q266",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "How far from an airbag cover should you sit, if you can still maintain full control of your vehicle?",
+    choices: [
+      "At least 10 inches.",
+      "At least 4 inches.",
+      "At least 18 inches."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to ride at least 10 inches from the airbag cover if you can still maintain full control of your vehicle.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q267",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "If your vehicle becomes disabled on the freeway, what should you do first?",
+    choices: [
+      "Safely pull over to the right shoulder.",
+      "Stop where you are and step out on the left side.",
+      "Turn around and drive against traffic to the nearest exit."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that if your vehicle stops working on the freeway, the first step is to safely pull over to the right shoulder.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q268",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "If your vehicle stalls on railroad tracks and a train is approaching with warning lights flashing, what should you do?",
+    choices: [
+      "Immediately exit, run diagonally in the direction the train is coming from, and then call 911.",
+      "Stay inside with your seat belt on until the train stops.",
+      "Push the vehicle straight down the tracks if you can."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that if a train is approaching and warning lights are flashing, you should immediately exit your vehicle, run diagonally in the direction the train is coming from, and call 911.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q269",
+    section: "Section 8: Safe Driving",
+    category: "safeDriving",
+    prompt: "What is the rule for adult drivers using a cell phone while driving?",
+    choices: [
+      "Use it only hands-free when necessary, mounted so it does not block your view, with only a single swipe or touch.",
+      "It is legal to hold it in one hand as long as you stay under the speed limit.",
+      "It may be used freely at stoplights."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says adult drivers should use a cell phone only in hands-free mode when necessary, mounted so it does not block the view, and using only a single swipe or touch feature.",
+    citation: "California Driver's Handbook (2025), Section 8: Safe Driving"
+  },
+  {
+    id: "q270",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "California's DUI laws apply to:",
+    choices: [
+      "Alcohol, illegal drugs, prescription drugs, over-the-counter drugs, and combinations that affect safe driving.",
+      "Alcohol only.",
+      "Illegal drugs only, but not medications from a doctor or pharmacy."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says DUI laws apply to alcohol and drugs, including medications from a doctor or pharmacy, if they affect your ability to drive safely.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q271",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "If you are 13 to 20 years old and are convicted of operating a bicycle while under the influence of alcohol or drugs, what may happen?",
+    choices: [
+      "Your driving privilege may be suspended or delayed for one year.",
+      "Nothing until you are convicted in a motor vehicle case.",
+      "You may lose bicycle-riding privileges for 30 days only."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a bicycle DUI conviction for someone age 13 to 20 can lead to a one-year suspension or delay of driving privilege.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q272",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "Which passengers are exempt from the open-container rule described in the handbook?",
+    choices: [
+      "Passengers in a bus, taxi, camper, or motorhome.",
+      "Passengers in any SUV with rear seats.",
+      "Passengers in any vehicle driven by someone over 25."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says the open-container rule does not apply if you are a passenger in a bus, taxi, camper, or motorhome.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q273",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "What BAC is illegal at any age if you are on DUI probation?",
+    choices: [
+      "0.01% or higher.",
+      "0.04% or higher.",
+      "0.08% or higher."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says it is illegal to drive with a BAC of 0.01% or higher at any age if you are on DUI probation.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q274",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "By driving in California, what do you consent to if an officer suspects you of DUI?",
+    choices: [
+      "A breath, blood, or urine test.",
+      "Only a roadside balance test.",
+      "Only a preliminary alcohol screening test."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that by driving in California, you consent to a breath, blood, or urine test if a law enforcement officer suspects you of DUI.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q275",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "If you agreed to a preliminary alcohol screening or breath test, what may still be required?",
+    choices: [
+      "A blood or urine test to detect the presence of drugs.",
+      "A written test on DUI laws.",
+      "A 24-hour waiting period before you may drive again."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that even if you agreed to a PAS or breath test, you may still be required to take a blood or urine test to detect drugs.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q276",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "After a DUI arrest, what may the law enforcement officer do with your driver's license?",
+    choices: [
+      "Take it and give you a temporary driver's license for 30 days.",
+      "Keep it for one year with no temporary license.",
+      "Return it immediately after the roadside test."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says an officer may take your driver's license and give you a temporary driver's license for 30 days after a DUI arrest.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q277",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "If you are convicted of DUI, how long will DMV suspend or revoke your driving privilege according to the handbook?",
+    choices: [
+      "One year.",
+      "Thirty days.",
+      "Three years."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says DMV will suspend or revoke your driving privilege for one year if you are convicted of DUI.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q278",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "Which requirement follows a DUI conviction in California?",
+    choices: [
+      "You must file an SR 22 or SR 1P and pay any applicable license reissue or restriction fees.",
+      "You must retake the written test every six months for two years.",
+      "You must sell the vehicle involved in the arrest."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a DUI conviction requires filing a California Insurance Proof Certificate (SR 22 or SR 1P) and paying applicable license reissue or restriction fees.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q279",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "What device may you be required to install after a DUI conviction?",
+    choices: [
+      "An ignition interlock device (IID).",
+      "An additional rearview mirror.",
+      "A speed governor."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a person convicted of DUI may be required to install an ignition interlock device on their vehicle.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q280",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "What is one additional penalty you may face after a DUI conviction?",
+    choices: [
+      "Up to six months in jail.",
+      "A permanent ban on vehicle ownership.",
+      "Automatic expungement after 30 days."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook lists additional DUI penalties that can include up to six months in jail, a fine, vehicle impound and storage fees, and civil lawsuits if serious injury or death is caused.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q281",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "How long do DUI convictions remain on your driver record?",
+    choices: [
+      "10 years.",
+      "3 years.",
+      "Until you complete a DUI program."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says all DUI convictions remain on your driver record for 10 years.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q282",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "If you are under 21 and are caught with alcohol in your vehicle, what can happen?",
+    choices: [
+      "Law enforcement can impound the vehicle for up to 30 days, and the court may fine you and suspend your license for one year or delay your first license for up to one year.",
+      "Only the alcohol is confiscated.",
+      "You get a warning if the container is sealed."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that for drivers under 21, law enforcement can impound the vehicle for up to 30 days and the court may fine the driver and suspend or delay licensing for one year.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q283",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "If you are under 21 and are convicted of DUI with a BAC of 0.01% or higher, DMV may:",
+    choices: [
+      "Revoke your driving privilege for one year and require you to complete a licensed DUI program.",
+      "Suspend your driving privilege for 24 hours only.",
+      "Take no action unless your BAC is 0.08% or higher."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says that if a driver under 21 is convicted of DUI with a BAC of 0.01% or higher, DMV may revoke driving privilege for one year and require a licensed DUI program.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q284",
+    section: "Section 9: Alcohol and Drugs",
+    category: "alcohol",
+    prompt: "If a driver under 21 has a PAS result of 0.05% or higher, what may happen next?",
+    choices: [
+      "The officer may require a breath or blood test, and a later test of 0.05% or higher may lead to arrest and suspension.",
+      "Nothing, because 0.05% is legal for drivers under 21.",
+      "The driver must only park the car for the night."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a PAS of 0.05% or higher for a driver under 21 can lead to a required breath or blood test, and a later 0.05% or higher result may lead to DUI arrest and suspension.",
+    citation: "California Driver's Handbook (2025), Section 9: Alcohol and Drugs"
+  },
+  {
+    id: "q285",
+    section: "Section 10: Financial Responsibility, Insurance Requirements, and Collisions",
+    category: "collisions",
+    prompt: "When must you have proof of financial responsibility with you?",
+    choices: [
+      "When you drive and when you take a drive test.",
+      "Only when you are involved in a collision.",
+      "Only when renewing your registration."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says you must have proof of financial responsibility when you drive and for a drive test.",
+    citation: "California Driver's Handbook (2025), Section 10: Financial Responsibility, Insurance Requirements, and Collisions"
+  },
+  {
+    id: "q286",
+    section: "Section 10: Financial Responsibility, Insurance Requirements, and Collisions",
+    category: "collisions",
+    prompt: "Who takes on financial responsibility for drivers younger than 18?",
+    choices: [
+      "Their parents or guardians.",
+      "Their driving school instructor.",
+      "DMV."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says parents or guardians take on financial responsibility for drivers younger than 18 and pay for damages if the driver is involved in a collision.",
+    citation: "California Driver's Handbook (2025), Section 10: Financial Responsibility, Insurance Requirements, and Collisions"
+  },
+  {
+    id: "q287",
+    section: "Section 10: Financial Responsibility, Insurance Requirements, and Collisions",
+    category: "registration",
+    prompt: "Before buying auto insurance, what should you verify about the agent, broker, or insurer?",
+    choices: [
+      "That they are licensed by the California Department of Insurance.",
+      "That they are listed by the California Highway Patrol.",
+      "That they sell policies in at least three other states."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to make sure the agent, broker, or insurance provider is licensed by the California Department of Insurance.",
+    citation: "California Driver's Handbook (2025), Section 10: Financial Responsibility, Insurance Requirements, and Collisions"
+  },
+  {
+    id: "q288",
+    section: "Section 10: Financial Responsibility, Insurance Requirements, and Collisions",
+    category: "registration",
+    prompt: "If you cannot afford liability insurance, what program does the handbook mention?",
+    choices: [
+      "The California Low Cost Automobile Insurance Program.",
+      "The DMV Collision Forgiveness Program.",
+      "The California Highway Repair Fund."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook points drivers to the California Low Cost Automobile Insurance Program at mylowcostauto.com or 1-866-602-8861.",
+    citation: "California Driver's Handbook (2025), Section 10: Financial Responsibility, Insurance Requirements, and Collisions"
+  },
+  {
+    id: "q289",
+    section: "Section 10: Financial Responsibility, Insurance Requirements, and Collisions",
+    category: "collisions",
+    prompt: "If you are in a collision and no one is hurt, what should you do before calling 911?",
+    choices: [
+      "Move your vehicle out of traffic.",
+      "Leave the scene to find a police station.",
+      "Wait in the traffic lane until an officer arrives."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to call 911 right away if anyone is hurt, and if no one is hurt, move your vehicle out of traffic and then call 911.",
+    citation: "California Driver's Handbook (2025), Section 10: Financial Responsibility, Insurance Requirements, and Collisions"
+  },
+  {
+    id: "q290",
+    section: "Section 10: Financial Responsibility, Insurance Requirements, and Collisions",
+    category: "collisions",
+    prompt: "Who may also file the required law-enforcement collision report if someone was injured or killed?",
+    choices: [
+      "Your insurance agent, broker, or legal representative.",
+      "Only the tow truck driver.",
+      "Only the DMV examiner."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says your insurance agent, broker, or legal representative can also file the law-enforcement report required within 24 hours when someone is injured or killed.",
+    citation: "California Driver's Handbook (2025), Section 10: Financial Responsibility, Insurance Requirements, and Collisions"
+  },
+  {
+    id: "q291",
+    section: "Section 10: Financial Responsibility, Insurance Requirements, and Collisions",
+    category: "collisions",
+    prompt: "Does the SR 1 reporting requirement apply to collisions on private property?",
+    choices: [
+      "Yes, it applies even if the collision happened on private property.",
+      "No, SR 1 reports are required only for public roads.",
+      "Only if a police officer tells you to file one."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says each driver must file an SR 1 whether or not they caused the collision, and this applies even if the collision happened on private property.",
+    citation: "California Driver's Handbook (2025), Section 10: Financial Responsibility, Insurance Requirements, and Collisions"
+  },
+  {
+    id: "q292",
+    section: "Section 10: Financial Responsibility, Insurance Requirements, and Collisions",
+    category: "collisions",
+    prompt: "What can happen if you fail to file a required SR 1 collision report with DMV?",
+    choices: [
+      "Your driving privilege will be suspended.",
+      "You will have to retake the knowledge test.",
+      "Nothing, as long as the police filed a report."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says your driving privilege will be suspended if you fail to file a required SR 1 report, and law enforcement will not make the report for you.",
+    citation: "California Driver's Handbook (2025), Section 10: Financial Responsibility, Insurance Requirements, and Collisions"
+  },
+  {
+    id: "q293",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "driverSafety",
+    prompt: "If DMV notifies you that action is being taken against your driving privilege, when must you request an administrative hearing?",
+    choices: [
+      "Within 10 days of being served, or within 14 days from the date the notice was mailed.",
+      "Within 30 days in all cases.",
+      "Only after the suspension has already begun."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says you must request the hearing within 10 days of being served or 14 days from the date the notice is mailed, or your right to a hearing is lost.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q294",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "driverSafety",
+    prompt: "At an administrative hearing, what evidence may you present?",
+    choices: [
+      "Relevant evidence and witnesses on your behalf.",
+      "Only documents already selected by DMV.",
+      "Only testimony from a police officer."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says you have the right to present relevant evidence and witnesses on your behalf.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q295",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "driverSafety",
+    prompt: "What does the handbook say about representation at an administrative hearing?",
+    choices: [
+      "You may testify on your own behalf or be represented by an attorney or other representative at your expense, and an attorney is not required.",
+      "You must hire an attorney before DMV will hear your case.",
+      "Only a family member may speak for you."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says you may testify for yourself or be represented by an attorney or other representative at your expense, and that an attorney is not required.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q296",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "driverSafety",
+    prompt: "If you want to question someone who prepared a document used as evidence in a DMV hearing, whose responsibility is it to get a subpoena?",
+    choices: [
+      "Yours.",
+      "DMV's.",
+      "The court's."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says DMV bases its case on written documents, and if you want to question someone connected to one of those documents, it is your responsibility to obtain a subpoena.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q297",
+    section: "Section 7: Laws and Rules of the Road",
+    category: "driverSafety",
+    prompt: "Which information in your driver record is generally not available to the public?",
+    choices: [
+      "Your physical or mental conditions, address, and social security number.",
+      "Your traffic convictions and collisions.",
+      "Your driver license number and class."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says most information in a driver record is public, except physical or mental conditions, address, and social security number.",
+    citation: "California Driver's Handbook (2025), Section 7: Laws and Rules of the Road"
+  },
+  {
+    id: "q298",
+    section: "Section 12: Driver Safety",
+    category: "driverSafety",
+    prompt: "When may DMV immediately suspend or revoke your driving privilege during the driver-safety process?",
+    choices: [
+      "When your physical or mental condition presents an immediate threat to public safety.",
+      "Whenever you turn 70 years old.",
+      "Whenever a family member requests a reexamination."
+    ],
+    answer: 0,
+    explanation:
+      "Section 12 says DMV may immediately suspend or revoke driving privilege if a physical or mental condition presents an immediate threat to public safety.",
+    citation: "California Driver's Handbook (2025), Section 12: Driver Safety"
+  },
+  {
+    id: "q299",
+    section: "Section 13: Seniors and Driving",
+    category: "driverSafety",
+    prompt: "What can DMV's Community Liaison and Outreach do for drivers?",
+    choices: [
+      "Provide useful tools and information and help as a go-between, but not represent you in a DMV hearing or reexamination.",
+      "Represent you in all DMV hearings automatically.",
+      "Override DMV examiner decisions on the spot."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says the Community Liaison can help drivers as a go-between and provide useful tools and information, but cannot represent them in a DMV hearing or reexamination.",
+    citation: "California Driver's Handbook (2025), Section 13: Seniors and Driving"
+  },
+  {
+    id: "q300",
+    section: "Section 13: Seniors and Driving",
+    category: "driverSafety",
+    prompt: "According to the handbook, DMV's Community Liaison and Outreach focuses especially on the concerns of which groups?",
+    choices: [
+      "Senior drivers and teens.",
+      "Commercial truck drivers and motorcyclists.",
+      "New residents and out-of-state visitors."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says the Community Liaison's primary function focuses on addressing the concerns of senior drivers and teens, and provides the contact number (833) 493-0675 for outreach services.",
+    citation: "California Driver's Handbook (2025), Section 13: Seniors and Driving"
   }
 ];
