@@ -38,20 +38,24 @@ const EXAM_MODES = {
 
 const BLUEPRINTS = {
   original: {
-    testing: 5,
-    roadPosition: 10,
-    rules: 12,
-    safeDriving: 12,
+    testing: 8,
+    roadPosition: 9,
+    rules: 10,
+    safeDriving: 10,
     alcohol: 3,
-    collisions: 4
+    collisions: 3,
+    registration: 1,
+    driverSafety: 2
   },
   renewal: {
-    testing: 2,
+    testing: 3,
     roadPosition: 4,
-    rules: 5,
-    safeDriving: 4,
+    rules: 4,
+    safeDriving: 3,
     alcohol: 1,
-    collisions: 2
+    collisions: 1,
+    registration: 1,
+    driverSafety: 1
   }
 };
 

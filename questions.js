@@ -1296,5 +1296,485 @@ export const QUESTION_BANK = [
     explanation:
       "The handbook says to notify the nearest humane society or law enforcement and not to try to move an injured animal yourself.",
     citation: "California Driver's Handbook (2025), Section 10: Financial Responsibility, Insurance Requirements, and Collisions"
+  },
+  {
+    id: "q87",
+    section: "Section 1: The California Driver's License",
+    category: "testing",
+    prompt: "Most drivers in California need which type of license to drive a passenger vehicle?",
+    choices: [
+      "A noncommercial Class C license.",
+      "A commercial Class C license.",
+      "A motorcycle license."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says most people need a noncommercial Class C driver's license to operate a regular passenger vehicle.",
+    citation: "California Driver's Handbook (2025), Section 1: The California Driver's License"
+  },
+  {
+    id: "q88",
+    section: "Section 1: The California Driver's License",
+    category: "testing",
+    prompt: "Beginning in May 2025, when do you need a REAL ID-compliant license or ID card?",
+    choices: [
+      "Only when registering a vehicle.",
+      "To board domestic flights and enter military bases or most federal facilities.",
+      "Only when taking the DMV knowledge test."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says a REAL ID is needed for domestic flights, military bases, and most federal facilities.",
+    citation: "California Driver's Handbook (2025), Section 1: The California Driver's License"
+  },
+  {
+    id: "q89",
+    section: "Section 1: The California Driver's License",
+    category: "testing",
+    prompt: "What is true about a California ID card?",
+    choices: [
+      "It can be used to drive if you are over 18.",
+      "It is issued for identification only and does not permit you to drive.",
+      "It replaces the need for proof of residency."
+    ],
+    answer: 1,
+    explanation:
+      "A California ID card is for identification purposes only and does not authorize driving.",
+    citation: "California Driver's Handbook (2025), Section 1: The California Driver's License"
+  },
+  {
+    id: "q90",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "What must you provide when applying for an instruction permit or driver's license?",
+    choices: [
+      "Proof of identity, two proofs of residency, and a social security number, with some exceptions.",
+      "Only a birth certificate and current insurance card.",
+      "Only a school ID if you are under 18."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook lists proof of identity, two proofs of residency, and a social security number among the required application items, with limited exceptions.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q91",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "How old must you be to apply for a Class C instruction permit if you are under 18?",
+    choices: [
+      "15 years old.",
+      "15 and a half years old.",
+      "16 years old."
+    ],
+    answer: 1,
+    explanation:
+      "Applicants under 18 must be at least 15 1/2 years old to apply for a Class C instruction permit.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q92",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "Before a minor may use an instruction permit, what must happen?",
+    choices: [
+      "The permit must be validated by a behind-the-wheel instructor when training begins.",
+      "The minor must wait 30 days no matter what.",
+      "The minor must first drive alone in a parking lot."
+    ],
+    answer: 0,
+    explanation:
+      "Minors must wait to use the instruction permit until they start behind-the-wheel training with an instructor who validates the permit.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q93",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "How long must a minor hold an instruction permit before scheduling the behind-the-wheel drive test, unless they turn 18?",
+    choices: [
+      "Three months.",
+      "Six months.",
+      "One year."
+    ],
+    answer: 1,
+    explanation:
+      "A minor must hold an instruction permit from California or another state for at least six months before scheduling the drive test, unless they turn 18 first.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q94",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "How much supervised practice must a minor complete before getting a California driver's license?",
+    choices: [
+      "30 hours total, including 5 at night.",
+      "40 hours total, including 10 at night.",
+      "50 hours total, including 10 at night."
+    ],
+    answer: 2,
+    explanation:
+      "The handbook requires at least 50 hours of practice for minors, including 10 hours of night driving.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q95",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "During the first 12 months of a provisional license, passengers under what age are restricted unless a qualified adult is present?",
+    choices: [
+      "Under 18.",
+      "Under 20.",
+      "Under 21."
+    ],
+    answer: 1,
+    explanation:
+      "A provisional driver cannot carry passengers under 20 years old unless accompanied by a parent, guardian, or another qualified California-licensed driver age 25 or older.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q96",
+    section: "Section 2: Getting an Instruction Permit and Driver's License",
+    category: "testing",
+    prompt: "A provisional driver may drive for school reasons only if they carry:",
+    choices: [
+      "A note signed by the school principal, dean, or designee.",
+      "A student ID card only.",
+      "A note from any adult passenger."
+    ],
+    answer: 0,
+    explanation:
+      "One exception to provisional restrictions is driving for school or a school activity, but the driver must carry a note signed by the principal, dean, or designee.",
+    citation: "California Driver's Handbook (2025), Section 2: Getting an Instruction Permit and Driver's License"
+  },
+  {
+    id: "q97",
+    section: "Section 4: Changing, Replacing, and Renewing Your Driver's License",
+    category: "testing",
+    prompt: "Is it legal to drive with an expired California driver's license?",
+    choices: [
+      "Yes, for up to 30 days after expiration.",
+      "Only if you have proof you renewed online.",
+      "No, it is against the law."
+    ],
+    answer: 2,
+    explanation:
+      "The handbook states plainly that it is against the law to drive with an expired driver's license.",
+    citation: "California Driver's Handbook (2025), Section 4: Changing, Replacing, and Renewing Your Driver's License"
+  },
+  {
+    id: "q98",
+    section: "Section 4: Changing, Replacing, and Renewing Your Driver's License",
+    category: "testing",
+    prompt: "When you receive a replacement driver's license, what happens to your old card?",
+    choices: [
+      "It remains valid until the replacement is activated.",
+      "It is no longer valid and should be destroyed if found later.",
+      "It may still be used as long as the address is current."
+    ],
+    answer: 1,
+    explanation:
+      "Once a replacement card is issued, the old card is no longer valid. If you later find it, the handbook says to destroy it.",
+    citation: "California Driver's Handbook (2025), Section 4: Changing, Replacing, and Renewing Your Driver's License"
+  },
+  {
+    id: "q99",
+    section: "Section 4: Changing, Replacing, and Renewing Your Driver's License",
+    category: "testing",
+    prompt: "If you are out of state and cannot renew before your license expires, what may you request?",
+    choices: [
+      "A one-year extension of your driver's license.",
+      "A five-year extension of your driver's license.",
+      "A permanent waiver of renewal requirements."
+    ],
+    answer: 0,
+    explanation:
+      "California allows eligible out-of-state drivers to request a one-year extension before the license expires.",
+    citation: "California Driver's Handbook (2025), Section 4: Changing, Replacing, and Renewing Your Driver's License"
+  },
+  {
+    id: "q100",
+    section: "Section 4: Changing, Replacing, and Renewing Your Driver's License",
+    category: "testing",
+    prompt: "Which driver's licenses are not eligible for the one-year out-of-state extension?",
+    choices: [
+      "REAL ID licenses.",
+      "Limited-term driver's licenses.",
+      "Commercial licenses."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook notes that limited-term driver's licenses are not eligible for the one-year extension.",
+    citation: "California Driver's Handbook (2025), Section 4: Changing, Replacing, and Renewing Your Driver's License"
+  },
+  {
+    id: "q101",
+    section: "Section 5: An Introduction to Driving",
+    category: "safeDriving",
+    prompt: "At least how far in advance should you signal before turning?",
+    choices: [
+      "50 feet.",
+      "100 feet.",
+      "200 feet."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says you should signal at least 100 feet before you turn.",
+    citation: "California Driver's Handbook (2025), Section 5: An Introduction to Driving"
+  },
+  {
+    id: "q102",
+    section: "Section 5: An Introduction to Driving",
+    category: "safeDriving",
+    prompt: "How long before changing lanes on a freeway should you signal?",
+    choices: [
+      "At least two seconds.",
+      "At least five seconds.",
+      "At least 10 seconds."
+    ],
+    answer: 1,
+    explanation:
+      "California says drivers should signal at least five seconds before changing lanes on a freeway.",
+    citation: "California Driver's Handbook (2025), Section 5: An Introduction to Driving"
+  },
+  {
+    id: "q103",
+    section: "Section 5: An Introduction to Driving",
+    category: "safeDriving",
+    prompt: "When should you turn on your headlights at sunset?",
+    choices: [
+      "Exactly at sunset.",
+      "30 minutes after sunset.",
+      "Only once it is fully dark."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says headlights must be used beginning 30 minutes after sunset and until 30 minutes before sunrise.",
+    citation: "California Driver's Handbook (2025), Section 5: An Introduction to Driving"
+  },
+  {
+    id: "q104",
+    section: "Section 5: An Introduction to Driving",
+    category: "safeDriving",
+    prompt: "If your vehicle breaks down and you cannot get completely off the road, where should you stop?",
+    choices: [
+      "Just over a hill so you are farther from traffic.",
+      "Where people can see you and your vehicle from behind.",
+      "Around a curve where your car is mostly out of the way."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says if you cannot get fully off the road, stop where drivers can see you from behind. Do not stop just over a hill or around a curve.",
+    citation: "California Driver's Handbook (2025), Section 5: An Introduction to Driving"
+  },
+  {
+    id: "q105",
+    section: "Section 11: Vehicle Registration Requirements",
+    category: "registration",
+    prompt: "After buying a vehicle in California, how long do you have to transfer ownership into your name?",
+    choices: [
+      "5 days.",
+      "10 days.",
+      "20 days."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says you have 10 days after buying a vehicle to transfer ownership into your name.",
+    citation: "California Driver's Handbook (2025), Section 11: Vehicle Registration Requirements"
+  },
+  {
+    id: "q106",
+    section: "Section 11: Vehicle Registration Requirements",
+    category: "registration",
+    prompt: "After selling a vehicle, when must you notify DMV?",
+    choices: [
+      "Within 5 days.",
+      "Within 10 days.",
+      "Within 30 days."
+    ],
+    answer: 0,
+    explanation:
+      "When you sell a vehicle, California requires you to notify DMV within five days by filing a Notice of Transfer and Release of Liability.",
+    citation: "California Driver's Handbook (2025), Section 11: Vehicle Registration Requirements"
+  },
+  {
+    id: "q107",
+    section: "Section 11: Vehicle Registration Requirements",
+    category: "registration",
+    prompt: "How long do new residents or people who get a job in California have to register an out-of-state vehicle?",
+    choices: [
+      "10 days.",
+      "20 days.",
+      "45 days."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says you have 20 days to register your vehicle after becoming a resident or getting a job in California.",
+    citation: "California Driver's Handbook (2025), Section 11: Vehicle Registration Requirements"
+  },
+  {
+    id: "q108",
+    section: "Section 11: Vehicle Registration Requirements",
+    category: "registration",
+    prompt: "Can DMV register an out-of-state vehicle that does not meet California emissions requirements?",
+    choices: [
+      "Yes, if the owner has insurance.",
+      "Yes, for the first year only.",
+      "No, DMV cannot register it if it does not qualify."
+    ],
+    answer: 2,
+    explanation:
+      "All vehicles registered in California must meet California requirements, including emissions standards. DMV cannot register a vehicle that does not qualify.",
+    citation: "California Driver's Handbook (2025), Section 11: Vehicle Registration Requirements"
+  },
+  {
+    id: "q109",
+    section: "Section 12: Driver Safety",
+    category: "driverSafety",
+    prompt: "What can be the basis for a DMV reexamination?",
+    choices: [
+      "Only a driver's age.",
+      "A physical or mental condition or a poor driving record.",
+      "Any traffic stop, even without concern about safe driving."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says a physical or mental condition or poor driver record can be the basis for a reexamination, not age alone.",
+    citation: "California Driver's Handbook (2025), Section 12: Driver Safety"
+  },
+  {
+    id: "q110",
+    section: "Section 12: Driver Safety",
+    category: "driverSafety",
+    prompt: "Who may refer a driver to DMV for reexamination by submitting form DS 699?",
+    choices: [
+      "A physician, law enforcement, or a family member.",
+      "Only a DMV examiner.",
+      "Only a judge."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says drivers can be referred to DMV by a physician, law enforcement, or a family member through a Request for Driver Reexamination form.",
+    citation: "California Driver's Handbook (2025), Section 12: Driver Safety"
+  },
+  {
+    id: "q111",
+    section: "Section 12: Driver Safety",
+    category: "driverSafety",
+    prompt: "If you receive a Notice of Priority Reexamination of Driver, how quickly must you contact DMV to begin the process?",
+    choices: [
+      "Within 24 hours.",
+      "Within five working days.",
+      "Within 10 calendar days."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says you have five working days to contact DMV after a priority reexamination notice or your driving privilege will be automatically suspended.",
+    citation: "California Driver's Handbook (2025), Section 12: Driver Safety"
+  },
+  {
+    id: "q112",
+    section: "Section 12: Driver Safety",
+    category: "driverSafety",
+    prompt: "Which of the following may DMV require during a reexamination?",
+    choices: [
+      "A knowledge, vision, or driving test.",
+      "Only a written apology to DMV.",
+      "Only a road test, never a knowledge test."
+    ],
+    answer: 0,
+    explanation:
+      "DMV may request medical information, conduct a reexamination, require knowledge, vision, or driving tests, or take other action depending on safety concerns.",
+    citation: "California Driver's Handbook (2025), Section 12: Driver Safety"
+  },
+  {
+    id: "q113",
+    section: "Section 12: Driver Safety",
+    category: "driverSafety",
+    prompt: "Driver's license restrictions are based on:",
+    choices: [
+      "A driver's age alone.",
+      "Conditions and the driver's ability, not age alone.",
+      "Whether the driver has ever owned a commercial vehicle."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says restrictions are based on conditions and ability, and specifically notes there are no senior-specific restrictions based solely on age.",
+    citation: "California Driver's Handbook (2025), Section 12: Driver Safety"
+  },
+  {
+    id: "q114",
+    section: "Section 13: Seniors and Driving",
+    category: "driverSafety",
+    prompt: "If you are 70 years old or older when your California driver's license expires, how must you renew?",
+    choices: [
+      "By mail only.",
+      "Online only.",
+      "In person, with a vision test."
+    ],
+    answer: 2,
+    explanation:
+      "The handbook says drivers age 70 or older must renew in person and pass a vision test. In some cases, additional exams may also be required.",
+    citation: "California Driver's Handbook (2025), Section 13: Seniors and Driving"
+  },
+  {
+    id: "q115",
+    section: "Section 13: Seniors and Driving",
+    category: "driverSafety",
+    prompt: "About when does DMV send a renewal notice before a driver's license expires?",
+    choices: [
+      "About 30 days before expiration.",
+      "About 60 days before expiration.",
+      "About 90 days before expiration."
+    ],
+    answer: 2,
+    explanation:
+      "DMV sends a renewal notice to the driver's address of record about 90 days before the license expires.",
+    citation: "California Driver's Handbook (2025), Section 13: Seniors and Driving"
+  },
+  {
+    id: "q116",
+    section: "Section 13: Seniors and Driving",
+    category: "driverSafety",
+    prompt: "Who is the Mature Driver Improvement Program designed for?",
+    choices: [
+      "Drivers age 55 and older.",
+      "Drivers age 62 and older.",
+      "Drivers age 70 and older only."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook describes the Mature Driver Improvement Program as an eight-hour course for drivers age 55 and older.",
+    citation: "California Driver's Handbook (2025), Section 13: Seniors and Driving"
+  },
+  {
+    id: "q117",
+    section: "Section 13: Seniors and Driving",
+    category: "driverSafety",
+    prompt: "How long is a Mature Driver Improvement Program completion certificate valid?",
+    choices: [
+      "One year.",
+      "Three years.",
+      "Five years."
+    ],
+    answer: 1,
+    explanation:
+      "A completion certificate from the Mature Driver Improvement Program is valid for three years, and can be renewed with another four-hour course.",
+    citation: "California Driver's Handbook (2025), Section 13: Seniors and Driving"
+  },
+  {
+    id: "q118",
+    section: "Section 13: Seniors and Driving",
+    category: "driverSafety",
+    prompt: "At what age are you eligible for a no-fee Senior ID card in California?",
+    choices: [
+      "55.",
+      "62.",
+      "65."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says people age 62 or older are eligible for a no-fee Senior ID card.",
+    citation: "California Driver's Handbook (2025), Section 13: Seniors and Driving"
   }
 ];
