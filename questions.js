@@ -1776,5 +1776,815 @@ export const QUESTION_BANK = [
     explanation:
       "The handbook says people age 62 or older are eligible for a no-fee Senior ID card.",
     citation: "California Driver's Handbook (2025), Section 13: Seniors and Driving"
+  },
+  {
+    id: "q119",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "If you do not pass your vision test, what may DMV require?",
+    choices: [
+      "That your eye doctor complete a Report of Vision Examination (DL 62).",
+      "That you immediately take the road test again.",
+      "That you wait 30 days before reapplying."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says applicants who do not pass the vision test may be asked to have an eye doctor complete a Report of Vision Examination (DL 62).",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q120",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "If you use a rental car for your California drive test, which statement is true?",
+    choices: [
+      "Any rental car is fine as long as it has insurance.",
+      "Your name must be on the rental contract, and the contract must not exclude behind-the-wheel tests.",
+      "Rental cars may be used only by drivers under 18."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook allows a rental vehicle only if your name is on the contract and the contract does not exclude behind-the-wheel drive tests.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q121",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "If a minor fails the behind-the-wheel drive test, how long must they wait to retake it?",
+    choices: [
+      "Seven days, not counting the day of failure.",
+      "Fourteen days, not counting the day of failure.",
+      "Thirty days."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says minors must wait 14 days to retake a failed behind-the-wheel test, not including the day of the failure.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q122",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "During the behind-the-wheel drive test, what is the rule on video or audio recording devices?",
+    choices: [
+      "They are allowed if the examiner agrees.",
+      "They are prohibited unless the recording is live-streamed to DMV.",
+      "They are prohibited, and if they cannot be turned off, they must be blocked so no recording occurs."
+    ],
+    answer: 2,
+    explanation:
+      "The handbook prohibits recording devices during the drive test. If the device cannot be turned off or disabled, it must be blocked so there is no visual or audio recording.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q123",
+    section: "Section 5: An Introduction to Driving",
+    category: "safeDriving",
+    prompt: "When is one-hand steering appropriate?",
+    choices: [
+      "Only when backing up and looking behind you, or when operating controls that require you to remove a hand from the wheel.",
+      "Whenever you are traveling below 25 mph.",
+      "Whenever you are in the right lane."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook lists only two situations for one-hand steering: backing while looking behind you, and operating controls that require a hand off the wheel.",
+    citation: "California Driver's Handbook (2025), Section 5: An Introduction to Driving"
+  },
+  {
+    id: "q124",
+    section: "Section 5: An Introduction to Driving",
+    category: "safeDriving",
+    prompt: "If your signal lights are not working or bright sunlight makes them hard to see, what should you use?",
+    choices: [
+      "Your horn only.",
+      "Hand-and-arm signals.",
+      "Your emergency flashers only."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says to use hand-and-arm signals if the vehicle's signal lights are not functioning or are hard to see in bright sunlight.",
+    citation: "California Driver's Handbook (2025), Section 5: An Introduction to Driving"
+  },
+  {
+    id: "q125",
+    section: "Section 5: An Introduction to Driving",
+    category: "safeDriving",
+    prompt: "When must you use your headlights because of darkness?",
+    choices: [
+      "Only when streetlights are off.",
+      "When it is too dark to see from 1,000 feet away.",
+      "Only after midnight."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says to use headlights whenever it is too dark to see from 1,000 feet away.",
+    citation: "California Driver's Handbook (2025), Section 5: An Introduction to Driving"
+  },
+  {
+    id: "q126",
+    section: "Section 5: An Introduction to Driving",
+    category: "safeDriving",
+    prompt: "If your vehicle does not have emergency flashers and you must stop because of vehicle trouble, what should you use?",
+    choices: [
+      "Your turn signals.",
+      "Your high beams.",
+      "Your parking brake only."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to use your turn signals if your vehicle does not have emergency flashers and you must stop because of trouble.",
+    citation: "California Driver's Handbook (2025), Section 5: An Introduction to Driving"
+  },
+  {
+    id: "q127",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "A single solid yellow line on your side of a two-way road means:",
+    choices: [
+      "You may pass if you are driving faster than traffic.",
+      "Do not pass if there is only one lane going your direction.",
+      "You may use the line as a left-turn lane."
+    ],
+    answer: 1,
+    explanation:
+      "A single solid yellow line marks the center of a two-way road, and you should not pass when there is only one lane going your direction and the solid yellow is on your side.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q128",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "What does a broken yellow line next to your lane mean?",
+    choices: [
+      "You may pass if it is safe.",
+      "You must stay in your lane at all times.",
+      "You may park there temporarily."
+    ],
+    answer: 0,
+    explanation:
+      "A broken yellow line means you may pass when the broken line is next to your lane and the pass can be completed safely.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q129",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "Broken white lines separate:",
+    choices: [
+      "Traffic lanes moving in the same direction.",
+      "A parking lane from the curb.",
+      "A bicycle lane from a turn lane only."
+    ],
+    answer: 0,
+    explanation:
+      "Broken white lines separate traffic lanes on roads with two or more lanes going the same direction.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q130",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "Large broken lines marking your lane usually mean:",
+    choices: [
+      "You are entering a school zone.",
+      "The lane is ending or you should prepare to exit or merge.",
+      "Passing is prohibited for the next mile."
+    ],
+    answer: 1,
+    explanation:
+      "End-of-lane markings are often large broken lines that warn you the lane is ending or that you should prepare to exit or merge.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q131",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "A yield line is made of:",
+    choices: [
+      "A row of solid white triangles pointing toward approaching vehicles.",
+      "Yellow diamonds in the center of the road.",
+      "Short blue dashes at the curb."
+    ],
+    answer: 0,
+    explanation:
+      "A yield line is a row of solid white triangles that shows approaching vehicles where to yield or stop.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q132",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "On a multilane road, which lane is the Number 1 lane?",
+    choices: [
+      "The far-right lane.",
+      "The center lane.",
+      "The left or fast lane."
+    ],
+    answer: 2,
+    explanation:
+      "The handbook says the left lane is called the Number 1 lane, with lanes to the right numbered 2, 3, and so on.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q133",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "Which driver may use an HOV lane without meeting the usual passenger count?",
+    choices: [
+      "A driver of a low-emission or zero-emission vehicle displaying a DMV-issued decal.",
+      "Any driver who is late for work.",
+      "Any driver traveling below the speed limit."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says low-emission or zero-emission vehicles may use HOV lanes when displaying the proper DMV-issued decal, subject to posted rules.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q134",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "How is an HOV lane typically marked on the road surface?",
+    choices: [
+      "With a diamond symbol and the words Carpool Lane.",
+      "With a solid red stripe and the word Express.",
+      "With blue arrows only."
+    ],
+    answer: 0,
+    explanation:
+      "The road surface in an HOV lane is marked with a diamond symbol and the words Carpool Lane.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q135",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "A buffered bike lane uses what kind of markings?",
+    choices: [
+      "Chevrons or diagonal markings to create greater separation.",
+      "A double yellow line and raised markers.",
+      "Red paint only."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says buffered bike lanes use chevrons or diagonal markings to provide greater separation from traffic and on-street parking.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q136",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "Shared roadway bicycle markings are used to:",
+    choices: [
+      "Reserve the lane only for bicyclists.",
+      "Alert drivers that bicyclists may occupy the lane and help bicyclists keep a safe lane position.",
+      "Mark a temporary construction detour."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says shared roadway bicycle markings alert drivers that bicyclists can occupy the lane and help bicyclists maintain a safe lane position.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q137",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "At a dedicated right-turn lane that does not merge into another lane, when may you turn?",
+    choices: [
+      "Only when the light for through traffic turns green.",
+      "You may turn without stopping for the through-traffic red light, but you must obey any signal or sign on the right curb.",
+      "Never on red under any circumstances."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says a dedicated right-turn lane may allow you to turn even if the light for through traffic is red, but you must obey any sign or signal controlling the right-turn lane itself.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q138",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "While waiting to make a left turn, why should you keep your wheels pointed straight ahead?",
+    choices: [
+      "It helps you accelerate faster into the turn.",
+      "If you are hit from behind, you are less likely to be pushed into oncoming traffic.",
+      "It keeps your brake lights brighter."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook warns that if your wheels are already turned left and you are struck from behind, you may be pushed into oncoming traffic.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q139",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "When turning right from a one-way street onto another one-way street, you should:",
+    choices: [
+      "Start in the far-right lane and, if safe, you may end the turn in any lane.",
+      "Start in the center lane and end in the far-left lane.",
+      "Always end in the lane closest to the right curb only."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook's turn examples say a right turn from a one-way street onto another one-way street starts in the far-right lane and may end in any lane if safe.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q140",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "At a T intersection from a one-way street onto a two-way street, which statement is true?",
+    choices: [
+      "You may turn only right from the far-right lane.",
+      "Traffic going straight through the intersection has the right-of-way, and you may turn either right or left from the center lane.",
+      "You must always stop and wait for a green arrow."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook's example for a T intersection says through traffic has the right-of-way and you may turn either right or left from the center lane.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q141",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "When stopping behind another vehicle, how much space should you leave?",
+    choices: [
+      "Enough space to see the other vehicle's rear wheels.",
+      "Enough space to see only its rear bumper.",
+      "No extra space if traffic is heavy."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says if you stop behind a vehicle, leave enough space to see its rear wheels.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q142",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "When waiting to turn left, what should you assume about an oncoming vehicle with its right-turn signal on?",
+    choices: [
+      "It will definitely turn before reaching you.",
+      "It may be signaling by mistake or may turn after passing you, so wait for it to start the turn.",
+      "You may go as soon as the signal begins blinking."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says not to assume an oncoming driver with a right-turn signal will turn before reaching you. Wait until the vehicle actually starts turning.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q143",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "To safely pass near a hill or curve, how far ahead should the hill or curve generally be?",
+    choices: [
+      "At least one-quarter mile ahead.",
+      "At least one-third of a mile ahead.",
+      "At least one full mile ahead."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says that to pass safely, a hill or curve should be at least one-third of a mile ahead.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q144",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "Where are you not allowed to pass within 100 feet?",
+    choices: [
+      "An intersection, bridge, tunnel, railroad crossing, or other hazardous area.",
+      "A driveway or alley only.",
+      "A bike lane only."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says not to pass within 100 feet of an intersection, bridge, tunnel, railroad crossing, or other hazardous area.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q145",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "If another vehicle is passing you, what should you do?",
+    choices: [
+      "Increase speed to prevent it from cutting in.",
+      "Move toward the shoulder.",
+      "Maintain your lane position and speed, and allow it to pass."
+    ],
+    answer: 2,
+    explanation:
+      "The handbook says if a vehicle is passing you or signals to pass, allow the pass by maintaining your lane position and speed.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q146",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "When parallel parking, how large should the space be?",
+    choices: [
+      "At least three feet longer than your vehicle.",
+      "At least one foot longer than your vehicle.",
+      "Exactly the same length as your vehicle."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to look for a parallel parking space that is at least three feet longer than your vehicle.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q147",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "When beginning to back into a parallel parking space, about what angle should your vehicle take?",
+    choices: [
+      "About 15 degrees.",
+      "About 45 degrees.",
+      "About 90 degrees."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says to begin backing into a parallel parking space at about a 45-degree angle.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q148",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "In straight-line backing practice, how far should you back while staying near the curb?",
+    choices: [
+      "One vehicle length within one foot of the curb.",
+      "Three vehicle lengths while remaining within three feet of the curb.",
+      "Five vehicle lengths while remaining within six feet of the curb."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says to back in a straight line for three vehicle lengths while remaining within three feet of the curb.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q149",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "What does a green-painted curb mean?",
+    choices: [
+      "Passenger loading only.",
+      "Park for a limited time.",
+      "No stopping, standing, or parking."
+    ],
+    answer: 1,
+    explanation:
+      "A green curb means parking is allowed only for a limited time, with the limit usually posted on signs or painted on the curb.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q150",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "At a yellow curb, a driver of a noncommercial vehicle is usually required to:",
+    choices: [
+      "Stay with the vehicle while loading or unloading passengers or freight.",
+      "Leave the vehicle immediately after stopping.",
+      "Use the curb only at night."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says yellow curbs are for loading and unloading passengers and freight, and drivers of noncommercial vehicles are usually required to stay with the vehicle.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q151",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "A red-painted curb means:",
+    choices: [
+      "No stopping, standing, or parking, except buses may stop at a bus-only red zone.",
+      "Stopping is allowed for less than two minutes.",
+      "Passenger loading only."
+    ],
+    answer: 0,
+    explanation:
+      "Red curbs mean no stopping, standing, or parking. The handbook notes that buses may stop at red zones marked for buses only.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q152",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "How close may you park to a sidewalk ramp for disabled persons?",
+    choices: [
+      "No closer than three feet.",
+      "No closer than ten feet.",
+      "You may park directly next to it if you stay in the car."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says never park within three feet of a sidewalk ramp for disabled persons.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q153",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "May you park in the crosshatched area next to a disabled parking space?",
+    choices: [
+      "Yes, if you have disabled plates.",
+      "No, never.",
+      "Yes, but only to load passengers."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says never park in the crosshatched diagonal-lined area next to a designated disabled parking space.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q154",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "Who may park in a space designated for parking or fueling zero-emission vehicles?",
+    choices: [
+      "Any vehicle using hazard flashers.",
+      "Only a zero-emission vehicle.",
+      "Any hybrid or low-speed vehicle."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says never park in a space designated for parking or fueling zero-emission vehicles unless you are driving a zero-emission vehicle.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q155",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "Where is parking prohibited near a safety zone?",
+    choices: [
+      "Only in front of the sign marking the zone.",
+      "Between the safety zone and the curb.",
+      "Only during rush hour."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook lists parking between a safety zone and the curb as illegal.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q156",
+    section: "Section 6: Navigating the Roads",
+    category: "safeDriving",
+    prompt: "If you must stop on a freeway because of an emergency, what should you do?",
+    choices: [
+      "Stop partly in the right lane so help can find you.",
+      "Park completely off the pavement and stay in your vehicle with the doors locked until help arrives.",
+      "Leave the vehicle and stand behind it."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says that if you must stop on a freeway, park completely off the pavement and stay in your vehicle with the doors locked until help arrives.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q157",
+    section: "Section 6: Navigating the Roads",
+    category: "safeDriving",
+    prompt: "During a law enforcement stop, what should you do first to show you see the officer?",
+    choices: [
+      "Turn on your right turn signal.",
+      "Turn on your emergency flashers and stop immediately in the lane.",
+      "Step out of the vehicle and wave."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to turn on your right turn signal to acknowledge that you see the officer.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q158",
+    section: "Section 6: Navigating the Roads",
+    category: "safeDriving",
+    prompt: "During a law enforcement stop, where should you move your vehicle?",
+    choices: [
+      "Completely onto the right shoulder, even if you are in the HOV lane.",
+      "To the left shoulder if traffic is lighter there.",
+      "Stop wherever you are as soon as the lights come on."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to move completely onto the right shoulder during a law enforcement stop, even if you are in the carpool or HOV lane.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q159",
+    section: "Section 6: Navigating the Roads",
+    category: "safeDriving",
+    prompt: "During a traffic stop, you should usually:",
+    choices: [
+      "Remain inside your vehicle unless directed to get out, and keep your hands visible.",
+      "Step out and walk toward the officer with your documents.",
+      "Search the glove box while the officer approaches."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to remain inside the vehicle unless directed otherwise, roll down the window, and keep hands in clear view before the officer makes contact.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q160",
+    section: "Section 6: Navigating the Roads",
+    category: "safeDriving",
+    prompt: "Under California law, who may ask about your immigration status during a traffic stop?",
+    choices: [
+      "Any city or county law enforcement officer.",
+      "Only federal law enforcement officers.",
+      "Only DMV investigators."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says California law prohibits state and local officers from asking about immigration status, and only federal law enforcement officers may do so.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q161",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "To reduce the risk of collisions when changing lanes, you should:",
+    choices: [
+      "Stay in one lane as much as possible and avoid weaving in and out of traffic.",
+      "Move between lanes often so other drivers can see you.",
+      "Use the shoulder instead of waiting for an opening."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says to stay in one lane as much as possible and not weave in and out of traffic.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q162",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "If you miss your turn, what should you do?",
+    choices: [
+      "Stop in the lane and back up carefully.",
+      "Keep driving until you can safely and legally turn around.",
+      "Make an immediate turn from whatever lane you are in."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says if you miss a turn, keep driving until you can safely and legally turn around.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q163",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "What is a separated bikeway?",
+    choices: [
+      "A bike lane that is physically separated from motor vehicle traffic and reserved for bicyclists.",
+      "A bike route that shares a regular travel lane with cars.",
+      "Any shoulder that bicyclists are allowed to use."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says a separated bikeway is physically separated from motor vehicle traffic and is for exclusive bicyclist use.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q164",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "What is the rule for a public transit bus lane?",
+    choices: [
+      "You may drive in it whenever traffic is slow.",
+      "It is illegal to drive, stop, park, or leave a vehicle there, but you may cross it to make a right turn.",
+      "It may be used like a bike lane when buses are not present."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says drivers may not drive, stop, park, or leave a vehicle in a bus-only lane, but may cross it to make a right turn.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q165",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "Once you start moving through an intersection, you should:",
+    choices: [
+      "Keep going and follow through with the maneuver.",
+      "Stop in the middle if you change your mind.",
+      "Turn across lanes if that gets you back on route sooner."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says once you start moving through an intersection, keep going. If you start a turn, follow through with it.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q166",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "When passing on the right, what must you never do?",
+    choices: [
+      "Use a one-way street.",
+      "Pass a driver who is turning left.",
+      "Drive off the paved or main-traveled part of the road."
+    ],
+    answer: 2,
+    explanation:
+      "The handbook says drivers may never leave the paved or main-traveled part of the road in order to pass.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q167",
+    section: "Section 6: Navigating the Roads",
+    category: "roadPosition",
+    prompt: "If you are driving in a lane marked with large broken lines, you should be prepared:",
+    choices: [
+      "For the lane to end or for you to exit or merge.",
+      "To stop for a school bus.",
+      "To enter a carpool lane."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says large broken lines usually mark an ending lane, so you should be prepared to exit or merge.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q168",
+    section: "Section 6: Navigating the Roads",
+    category: "safeDriving",
+    prompt: "If you are stopped by law enforcement, what documents must the driver produce?",
+    choices: [
+      "A driver's license, proof of insurance, and vehicle registration.",
+      "A passport and birth certificate.",
+      "Only a driver's license."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says the driver of a stopped vehicle must produce a driver's license, proof of insurance, and vehicle registration when requested by law enforcement.",
+    citation: "California Driver's Handbook (2025), Section 6: Navigating the Roads"
+  },
+  {
+    id: "q169",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "What mirror requirement must your vehicle meet for the California drive test?",
+    choices: [
+      "At least two rearview mirrors, with one on the left side of the vehicle.",
+      "A center rearview mirror only.",
+      "Outside mirrors on both sides only, with no inside mirror."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says the test vehicle must have at least two rearview mirrors, and one must be on the left side.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q170",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "Which tire is not allowed during a California drive test?",
+    choices: [
+      "An all-season tire.",
+      "A donut spare tire.",
+      "A radial tire."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says the use of a donut tire is not allowed during a drive test.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q171",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "What is true about seat belts in the vehicle used for your drive test?",
+    choices: [
+      "Only the driver's seat belt must work.",
+      "All seat belts must work properly and be used by the people in the vehicle.",
+      "Seat belts are optional if the car has airbags."
+    ],
+    answer: 1,
+    explanation:
+      "The handbook says all seat belts must work properly and be used by the individual or individuals in the vehicle during the drive test.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
+  },
+  {
+    id: "q172",
+    section: "Section 3: The Testing Process",
+    category: "testing",
+    prompt: "What must be true about the driver's side window for the drive test vehicle?",
+    choices: [
+      "It must open.",
+      "It may be permanently sealed if the air conditioner works.",
+      "It only needs to crack open one inch."
+    ],
+    answer: 0,
+    explanation:
+      "The handbook says the window on the driver side must open for the drive test.",
+    citation: "California Driver's Handbook (2025), Section 3: The Testing Process"
   }
 ];
